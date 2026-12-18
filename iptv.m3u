@@ -17,8 +17,8 @@ http://187.245.231.226:8000/play/a0uz/index.m3u8
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/LywVFdz8ohpvvPE1eIt2jnRRjeAeSc1qEPwRCBIU3PLZ-8gn2gTwfUMb-4u2SuQOt3bxgvAbRg=s900-c-k-c0x00ffffff-no-rj" group-title="CANALES DE TV",AZTECA NORESTE
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/4fc786b7-431e-b879-d9cb-9bca44d62156/source/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbXJV4nN5h6RlgFCs4_T9G8I7AjxQgobFlU8_pF_DBAX_Ch-Iu_cTYGIfg&s=10" group-title="CANALES DE TV",CANAL CLARO
-https://jmp2.uk/plu-68224482c5d53e1351aaf2f2.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK9x3s07g1Ut7nMS5ZHlyFfadWZJsglLR87KGPtAzllmNQuNU2nKAo-Djw&s=10" group-title="CANALES DE TV",TELEMUNDO
+https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/414KGfWaFbL.png" group-title="CANALES DE TV",UNIVISION LATINOAMÉRICA
 https://cablered.iptvperu.tv:1936/cablered/univision-srt_new/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtunDk5y661f-W15axXUNBW1TU-AjJwaEHoV7tY5vL8g&s=10" group-title="CANALES DE TV",TELEMUNDO PUERTO RICO
